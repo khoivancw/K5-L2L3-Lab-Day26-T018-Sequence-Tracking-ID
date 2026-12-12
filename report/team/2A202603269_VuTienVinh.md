@@ -19,7 +19,7 @@
 - **Kiểm tra hình học tại chỗ nối:** Rà soát kết quả đối chiếu `khac_biet_p1.csv` và `khac_biet_p2.csv` để xác nhận không có cặp khối nào vượt ngưỡng lệch kích thước `15%` hoặc lệch hướng `15°` tại cả 4 frame gối.
 - **Phase 1 (cuboid):** Hoàn thành dữ liệu khúc `16–24` (commit `5141242`) với `63` khối (`33 Pedestrian`, `21 Car`, `9 Van`), chuẩn hóa thành `nop_bai/p1/goc/5.json` và `nop_bai/p1/5.json`.
 - **Kiểm chéo & sửa lỗi:** So sánh bản gốc `nop_bai/p2/goc/5.json` (`9` Track, `5` Shape, commit `67116ad`) với bản sau rà Job 80 `nop_bai/p2/5.json` (`9` Track, `4` Shape): loại bỏ khối `gid 24` ở frame `21` không đạt điều kiện, bổ sung hiển thị `gid 2` tại frame `18, 21` và tinh chỉnh vị trí tâm của `gid 1, 2, 3` trên đoạn `18–24`.
-- **Phase 2 (tracking & `gid`):** Nhận `gid` bàn giao tại frame gối `16` (bao gồm `gid 1, 2, 3, 4, 6, 15, 16, 17, 19, 21, 22`) và cấp mới `gid 23` (`Car`, frame `19–24`) cùng `gid 25` (`Pedestrian` 1-frame tại frame `23`).
+- **Phase 2 (tracking & `gid`):** Nhận `gid` bàn giao tại frame gối `16` (bao gồm `gid 1, 2, 3, 4, 6, 15, 16, 17, 21, 22`) và cấp mới `gid 23` (`Car`, frame `19–24`) cùng `gid 25` (`Pedestrian` 1-frame tại frame `23`).
 
 ## 4. Bằng chứng
 
