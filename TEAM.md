@@ -3,8 +3,8 @@
 ## Thông tin nhóm
 
 - Tên nhóm: T018
-- Lớp / Level: L2A (BuildPhaseA)
-- Repo nhóm: `K5-L2A-DAY26-T018-SequenceTrackingID`
+- Lớp / Level: L2L3 (BuildPhaseA)
+- Repo nhóm: `K5-L2L3-Lab-Day26-T018-Sequence-Tracking-ID`
 
 ## Thành viên
 
